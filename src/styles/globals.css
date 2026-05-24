@@ -1,0 +1,106 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background-900 text-gray-100;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-background-800/80 backdrop-blur-xl border border-neon-blue/20 rounded-xl shadow-card;
+  }
+
+  .glass-card-glow {
+    @apply glass-card shadow-neon-blue;
+  }
+
+  .tech-border {
+    @apply border border-neon-blue/30;
+  }
+
+  .status-dot {
+    @apply w-2 h-2 rounded-full animate-pulse-slow;
+  }
+
+  .status-dot-online {
+    @apply bg-status-success shadow-[0_0_8px_rgba(0,255,157,0.6)];
+  }
+
+  .status-dot-warning {
+    @apply bg-status-warning shadow-[0_0_8px_rgba(255,184,0,0.6)];
+  }
+
+  .status-dot-error {
+    @apply bg-status-error shadow-[0_0_8px_rgba(255,71,87,0.6)];
+  }
+
+  .status-dot-processing {
+    @apply bg-neon-blue shadow-[0_0_8px_rgba(0,212,255,0.6)];
+  }
+}
+
+@layer utilities {
+  .text-neon-glow {
+    text-shadow: 0 0 10px rgba(0, 212, 255, 0.5), 0 0 20px rgba(0, 212, 255, 0.3);
+  }
+
+  .text-neon-glow-purple {
+    text-shadow: 0 0 10px rgba(157, 78, 221, 0.5), 0 0 20px rgba(157, 78, 221, 0.3);
+  }
+
+  .scrollbar-thin::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-track {
+    @apply bg-background-900;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb {
+    @apply bg-background-600 rounded;
+  }
+
+  .scrollbar-thin::-webkit-scrollbar-thumb:hover {
+    @apply bg-background-700;
+  }
+}
+
+/* 自定义动画效果 */
+.grid-bg {
+  background-image:
+    linear-gradient(rgba(0, 212, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 212, 255, 0.03) 1px, transparent 1px);
+  background-size: 50px 50px;
+}
+
+.scan-line {
+  position: relative;
+  overflow: hidden;
+}
+
+.scan-line::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, rgba(0, 212, 255, 0.5), transparent);
+  animation: scan 3s linear infinite;
+}
+
+@keyframes scan {
+  0% {
+    top: 0;
+  }
+  100% {
+    top: 100%;
+  }
+}
