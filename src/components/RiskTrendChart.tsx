@@ -2,7 +2,7 @@
 
 import { TrendingUp } from 'lucide-react'
 import { LineChart, Line, XAxis, YAxis, CartesianGrid, Tooltip, ResponsiveContainer, Area, AreaChart } from 'recharts'
-import { riskTrendData } from '@/data/mock-data'
+import { riskTrendData } from '@/lib/mock-data'
 
 export default function RiskTrendChart() {
   return (

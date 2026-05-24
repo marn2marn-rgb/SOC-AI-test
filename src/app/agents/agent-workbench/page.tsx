@@ -6,6 +6,7 @@ import Link from 'next/link'
 import AgentCard from '@/components/AgentCard'
 import WorkflowFlow from '@/components/WorkflowFlow'
 import AgentLogPanel from '@/components/AgentLogPanel'
+import { WorkflowProvider } from '@/context/WorkflowContext'
 
 export default function AgentWorkbench() {
   const [currentTime, setCurrentTime] = useState(new Date())
@@ -16,6 +17,7 @@ export default function AgentWorkbench() {
   }, [])
 
   return (
+    <WorkflowProvider>
     <div className="min-h-screen bg-background-900 grid-bg">
       {/* 顶部导航 */}
       <header className="glass-card border-b border-neon-blue/20 px-6 py-4 mb-6">
@@ -155,5 +157,6 @@ export default function AgentWorkbench() {
         </div>
       </main>
     </div>
+    </WorkflowProvider>
   )
 }

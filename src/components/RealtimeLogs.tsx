@@ -1,7 +1,7 @@
 'use client'
 
 import { Terminal, Info, AlertCircle, AlertTriangle } from 'lucide-react'
-import { realtimeLogs } from '@/data/mock-data'
+import { realtimeLogs } from '@/lib/mock-data'
 
 function getLogIcon(level: string) {
   switch (level) {

@@ -2,7 +2,7 @@
 
 import { Target } from 'lucide-react'
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip, Legend } from 'recharts'
-import { attackTrendData } from '@/data/mock-data'
+import { attackTrendData } from '@/lib/mock-data'
 
 export default function AttackTrend() {
   const totalAttacks = attackTrendData.reduce((sum, item) => sum + item.value, 0)

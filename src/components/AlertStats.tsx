@@ -2,7 +2,7 @@
 
 import { AlertTriangle, Shield, CheckCircle2, XCircle } from 'lucide-react'
 import { PieChart, Pie, Cell, ResponsiveContainer, Tooltip, Legend } from 'recharts'
-import { alertStats } from '@/data/mock-data'
+import { alertStats } from '@/lib/mock-data'
 
 const alertData = [
   { name: '高危', value: alertStats.high, color: '#ff4757' },

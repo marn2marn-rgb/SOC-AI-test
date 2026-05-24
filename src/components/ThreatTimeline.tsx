@@ -1,7 +1,7 @@
 'use client'
 
 import { Shield, Search, Brain, Zap, FileText } from 'lucide-react'
-import { threatTimeline } from '@/data/mock-data'
+import { threatTimeline } from '@/lib/mock-data'
 
 function getTimelineIcon(type: string) {
   switch (type) {
